@@ -10,12 +10,24 @@
     }
 
     .links {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      height: 200px;
-      border: 3px solid green; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    padding: 20px;
+    margin: 20px 0;
+    border: 3px solid green;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+ 
+    .links:hover {
+        transform: translateY(-4px);
+        border-color: limegreen;
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
     }
 
     .headshot {

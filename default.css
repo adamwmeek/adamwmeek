@@ -1,20 +1,45 @@
+/* ---------- Base ---------- */
 body {
-    background-color: darkblue;
-}
-
-h1, h2, h3, h4, h5, li {
+    background: linear-gradient(160deg, darkblue 0%, #000a4d 100%);
+    background-attachment: fixed;
     color: white;
-    font-family: verdana;
+    font-family: verdana, sans-serif;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
 }
-
+ 
+/* ---------- Text ---------- */
+h1, h2, h3, h4, h5, h6, li {
+    color: white;
+    font-family: verdana, sans-serif;
+}
+ 
+h1 {
+    text-align: center;
+    letter-spacing: 1px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.25);
+}
+ 
 p {
     color: white;
-    font-family: verdana;
+    font-family: verdana, sans-serif;
     font-size: 20px;
 }
-
+ 
+/* ---------- Links ---------- */
 a {
-color: white;
-font-family: verdana;
-font-size: 20px;
+    color: white;
+    font-family: verdana, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    border-bottom: 2px solid limegreen;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+ 
+a:hover {
+    color: lightgreen;
+    border-bottom-color: lightgreen;
 }
